@@ -1,5 +1,6 @@
 ---------------------------------------------------------
 # Richard Bettridge a.k.a **ssshake**
+Location: Waterloo, Ontario, Canada
 ![](http://files.gamebanana.com/img/ico/sprays/blackmage.gif)
 
 ### BIO
@@ -13,6 +14,7 @@ asdf
 
 ---------------------------------------------------------
 # Example Member 1 a.k.a <Name on Discord>
+Location: <somewhere>
 ![](https://via.placeholder.com/128x128)
 
 ### BIO

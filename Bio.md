@@ -2,6 +2,8 @@
 # Richard Bettridge a.k.a **ssshake**
 ![](http://files.gamebanana.com/img/ico/sprays/blackmage.gif)
 
+### BIO
+
 asdf
 
 ### Links to collections / projects

@@ -7,7 +7,7 @@ Location: Waterloo, Ontario, Canada
 
 I got into collecting for a few reasons. One that's primarily on my mind lately is the more digital content I own the more I forget about. 11,000 roms doesn't mean as much as a handful of SNES cartridges. 
 
-I got into collecting old computers because you can just do more with them than with old video game systems. I learned quite a bit about the fundamentals of computer science from my commodore 64
+I got into collecting old computers because you can just do more with them than with old video game systems. I've learned quite a bit computers by going back to the basics on my c64.
 
 ### Links to collections / projects
 * [The Old Net](http://theoldnet.com)

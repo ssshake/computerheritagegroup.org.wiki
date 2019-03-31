@@ -13,7 +13,7 @@ asdf
 
 ---------------------------------------------------------
 # Example Member 1 a.k.a <Name on Discord>
-
+![](https://via.placeholder.com/128x128)
 
 ### BIO
 

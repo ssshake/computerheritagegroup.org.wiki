@@ -15,11 +15,11 @@ I got into collecting old computers because you can just do more with them than 
 * [Home Awesomation](http://homeawesomation.com)
 
 ---------------------------------------------------------
-# Example Member 1 a.k.a <Name on Discord>
+# Example Member 1 a.k.a < Name on Discord >
 ![](https://via.placeholder.com/128x128)
 
 ### BIO
-Location: <somewhere>
+Location: < somewhere >
 
 Here you can talk about yourself and what you're into this stuff.
 Copy everything between (and including) the ------ lines and paste it back into the document to make your own bio

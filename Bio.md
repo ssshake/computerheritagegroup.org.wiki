@@ -1,9 +1,9 @@
 ---------------------------------------------------------
 # Richard Bettridge a.k.a **ssshake**
-Location: Waterloo, Ontario, Canada
 ![](http://files.gamebanana.com/img/ico/sprays/blackmage.gif)
 
 ### BIO
+Location: Waterloo, Ontario, Canada
 
 asdf
 
@@ -14,10 +14,10 @@ asdf
 
 ---------------------------------------------------------
 # Example Member 1 a.k.a <Name on Discord>
-Location: <somewhere>
 ![](https://via.placeholder.com/128x128)
 
 ### BIO
+Location: <somewhere>
 
 Here you can talk about yourself and what you're into this stuff.
 Copy everything between (and including) the ------ lines and paste it back into the document to make your own bio

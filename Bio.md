@@ -1,3 +1,4 @@
+---------------------------------------------------------
 # Richard Bettridge a.k.a **ssshake**
 
 
@@ -15,7 +16,7 @@ asdf
 ### BIO
 
 Here you can talk about yourself and what you're into this stuff.
-Copy everything between the ------ lines and paste it back into the document to make your own bio
+Copy everything between (and including) the ------ lines and paste it back into the document to make your own bio
 
 ### Links to collections / projects
 * [Link 1](http://example.com)
